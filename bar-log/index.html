@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home bar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="app">
+    <div class="app__panel"> 
+        <h1 class="app__title">Home bar</h1> 
+
+        <p class="app__text">
+            Выбери коктейль, чтобы посмотреть рецепт
+        </p>
+
+        <select id="cocktails-select">
+            <option value="">- - -</option>
+            <option value="pina-colada">Pina colada</option>
+            <option value="paloma">Paloma</option>
+            <option value="cosmopolitan">Cosmopolitan</option>
+        </select>
+
+        <div class="cocktail-info" id="cocktailInfo">
+            <h2 class="cocktail-info__name"></h2>
+
+            <div class="cocktail-info__content">
+                <div class="cocktail-info__recipe"></div>
+                <img class="cocktail-info__photo" src="" alt="">
+            </div>
+
+            <div class="cocktail-info__taste"></div>
+        </div>   
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
